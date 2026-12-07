@@ -12,16 +12,14 @@ CoreSmith: install/uninstall utility software with winget
 
 ## Features
 
-* List of ~340 apps available in [winget](https://learn.microsoft.com/windows/package-manager/winget/), grouped by category (read from `WingetDB.csv`)
 * Check the apps you want; click an app to see its description
 * Export / Import the checked apps to/from a JSON file
-* Planned: install / uninstall the checked apps with winget
 
 
 
 ## User's Guide
 
-See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and usage.
+See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation and usage.
 
 
 
@@ -39,5 +37,6 @@ See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and 
 
 ## Roadmap
 
+* 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-08-01: Add: Winget: read apps from CSV file
 * 2026-08-01: Project started
