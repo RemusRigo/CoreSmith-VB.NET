@@ -4,8 +4,7 @@
       <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
       <MyType>WindowsForms</MyType>
       <OutputType>WinExe</OutputType>
-      <Platforms>x86;x64</Platforms>
-      <TargetFrameworks>net8.0-windows;net10.0-windows</TargetFrameworks>
+      <TargetFrameworks>net48;net8.0-windows;net10.0-windows</TargetFrameworks>
       <Platforms>x86;x64</Platforms>
       <StartupObject>Sub Main</StartupObject>
       <UseWindowsForms>true</UseWindowsForms>
@@ -13,7 +12,6 @@
 
    <PropertyGroup Condition="'$(TargetFramework)' != ''">
       <TfmName>$(TargetFramework.Replace('-windows', ''))</TfmName>
-      <TfmName Condition="'$(TargetFramework)' == 'net48'">net4.8</TfmName>
       <OutputPath>..\bin\$(Configuration)\$(TfmName) $(Platform)\</OutputPath>
       <IntermediateOutputPath>obj\$(Configuration)\$(TfmName) $(Platform)\</IntermediateOutputPath>
    </PropertyGroup>
