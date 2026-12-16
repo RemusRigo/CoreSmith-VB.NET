@@ -1,42 +1,51 @@
 # CoreSmith
-CoreSmith: install/uninstall utility software with winget
+CoreSmith: Install/Uninstall software utility
 
 
 
-## Author
+## 👤 Author
 
 * [@remusrigo](https://github.com/RemusRigo)
 * [@remusrigo](https://sourceforge.net/u/remusrigo/profile)
 
 
 
-## Features
+## ✨ Features
 
 * Check the apps you want; click an app to see its description
 * Export / Import the checked apps to/from a JSON file
 
 
 
-## User's Guide
+## ⚙️ User's Guide
 
 See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation and usage.
 
 
 
-## Statistics
+## 🛠️ Statistics
 
-![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
-![CMD](https://img.shields.io/badge/CMD-winget-lightblue)
-![VS](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
-![CSV](https://img.shields.io/badge/File-CSV-yellow)
+![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
 <br>
-![status](https://img.shields.io/badge/status-in%20progress-orange) 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/CoreSmith-VB.NET/total)
+![CMD](https://img.shields.io/badge/CMD-winget-lightblue)
+<br>
+![Runtime](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
+<br>
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+<br>
+![File](https://img.shields.io/badge/File-CSV-yellow)
+<br>
+![status](https://img.shields.io/badge/status-in%20progress-orange)
+<br>
+![Downloads](https://img.shields.io/github/downloads/RemusRigo/CoreSmith-VB.NET/total)
 
 
 
-## Roadmap
+## 🗺️ Roadmap
 
+* ToDo: Mod: Implement new UI & Skin
 * 2026-12-06: Fix: IDE error for multiple frameworks
 * 2026-08-01: Add: Winget: read apps from CSV file
 * 2026-08-01: Project started
